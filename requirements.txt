@@ -1,0 +1,13 @@
+matplotlib>=3.7
+numpy>=1.24
+pillow>=10.0
+psutil>=5.9
+pytest>=7.4
+pyyaml>=6.0
+scikit-learn>=1.3
+scipy>=1.10
+torch>=2.1
+
+# Optional GPU classifier backend used for the paper runs:
+# cupy-cuda12x
+# cuml-cu12

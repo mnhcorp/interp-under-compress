@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Interpretability Under Compression"
+type: software
+authors:
+  - family-names: Hossain
+    given-names: Mirza Nasir
+  - family-names: Bell
+    given-names: Sarah L.
+  - family-names: Bryson
+    given-names: Gareth
+  - family-names: Harris-Birtill
+    given-names: David
+repository-code: "https://github.com/mnhcorp/interp-under-compress"
+license: GPL-3.0-only
+preferred-citation:
+  type: conference-paper
+  title: "AUC Is Not Enough: Compression Can Preserve Classifier Performance While Altering Interpretable Structure in Pathology Embeddings"
+  authors:
+    - family-names: Hossain
+      given-names: Mirza Nasir
+    - family-names: Bell
+      given-names: Sarah L.
+    - family-names: Bryson
+      given-names: Gareth
+    - family-names: Harris-Birtill
+      given-names: David
+  year: 2026
+  conference:
+    name: "MI4MedFM at MICCAI 2026"
+  url: "https://openreview.net/forum?id=IkVmfqdxur"

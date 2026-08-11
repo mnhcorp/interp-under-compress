@@ -1,0 +1,66 @@
+run_name: spider_colorectal_uni_matched_z
+seed: 42
+
+dataset:
+  name: spider-colorectal
+  cache_root: external/cache-spider-colorectal-uni
+  train_split: train
+  test_split: test
+  label_map: external/cache-spider-colorectal-uni/label_map.json
+
+encoder:
+  name: uni
+  emb_dim: 1024
+
+compression:
+  fit_split: train
+  reconstruct: true
+
+auc_recovery:
+  enabled: true
+  evaluate_on: compressed_latent
+  classifier: logistic_regression
+  reference: normalized_1024d_embeddings
+
+sae_preservation:
+  enabled: true
+  evaluate_on: reconstructed_full_dimensional_embeddings
+  model_dir: external/sae-models/uni/spider/model-exp49152-l2-zscore-tied-prebias-acttopk250-bs32-lr0.0001
+  activation_batch_size: 1024
+  split: test
+  topk_patches: [12, 20, 50, 100]
+
+# These local metadata exports are inputs, not part of this release. They contain
+# the reviewed feature IDs and source-study grouping fields used by the scripts.
+pathologist_subset:
+  enabled: true
+  ratings_path: external/reviewed-feature-metadata/session-a
+  session_b_path: external/reviewed-feature-metadata/session-b
+  feature_id_column: feature_id
+
+outputs:
+  root: interp_under_compress/runs
+  materialize_reconstructions: false
+  save_feature_level_tables: true
+  save_summary_figures: true
+
+instrumentation:
+  enabled: true
+  sample_interval_sec: 5
+  record_cpu: true
+  record_process_memory: true
+  record_system_memory: true
+  record_gpu: true
+  write_resource_summary_json: true
+  write_resource_usage_csv: true
+
+rationale:
+  required: true
+  decision_source_labels:
+    - literature
+    - prior-run
+    - supervisor
+    - hypothesis
+    - default
+    - constraint
+    - debug

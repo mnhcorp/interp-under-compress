@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# External inputs are documented but never committed.
+external/
+data/
+cache/
+sae-models/
+study-export/
+
+# Generated runs and model artifacts.
+interp_under_compress/runs/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Local editor and OS state.
+.DS_Store
+.idea/
+.vscode/
+*.swp
