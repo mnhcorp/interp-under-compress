@@ -22,7 +22,7 @@ The camera-ready study uses corrected train-only normalization and matched metho
 | Geometry, inactivity, and margin-aware diagnostics | `run_024_matched_fast_diagnostics.py` |
 | PCA-47 SAE fine-tuning sanity arm | `run_018_pca48_reconstruction_finetune.py --dim 47 --stats-mode train-stats` |
 | Feature-level heterogeneity | `run_021_feature_heterogeneity_figure.py` |
-| Supplement S3 numerical receipts | `run_025_s3_receipts.py` |
+| Supplement S1 numerical receipts | `run_025_s3_receipts.py` |
 | Six-metric recovery figure | `run_026_matched_z_figure_synthesis.py` |
 | Threshold-crossing figure | `run_027_matched_z_threshold_figure.py` |
 

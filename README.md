@@ -15,7 +15,7 @@ This repository contains the experiment and analysis scripts introduced for the 
 - multi-seed aggregation and fast diagnostics;
 - the PCA reconstruction-manifold fine-tuning check;
 - feature-level heterogeneity analysis; and
-- the numerical and plotting scripts used for the manuscript and Supplement S3.
+- the numerical and plotting scripts used for the manuscript and Supplement S1.
 
 It does **not** redistribute SPIDER images, UNI weights, generated embeddings, SAE weights, pathologist responses, reviewed-feature labels, or patch panels. The SAE implementation and checkpoint are maintained by [Histoscope](https://github.com/mnhcorp/histoscope) and are not duplicated here. Upstream data and model assets remain governed by their own access terms.
 
